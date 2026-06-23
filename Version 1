@@ -1,0 +1,31 @@
+# progamme principal
+while True:
+    # présentation du menu
+    print("Menu\n1-Addition\n2-Soustraction\n3-Multiplication\n4-Division")
+
+    operation = input("Choisissez une opération : ")
+    a = int(input("Entrer le premier nombre : "))
+    b = int(input("Entrer le second nombre : "))
+
+    if operation == "1":
+        print("resultat :", a + b)
+        historique = []
+        historique.append(a + b)
+        print(historique)
+    elif operation == "2":
+        print("resultat :", a - b )
+    elif operation == "3":
+        print("resultat :", a * b )
+    elif operation == "4":
+        if b != 0:
+            print("resultat :", a / b )
+        else:
+            print("Math error")
+    
+    # demander si l'utilisateur veut continuer 
+    poursuivre = input("Voulez-vous continuer ? (O/N)")
+    if poursuivre == "O":
+        continue
+    else:
+        break
+
